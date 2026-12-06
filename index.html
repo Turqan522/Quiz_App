@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input type="checkbox" id="theme" hidden>
+  <input type="radio" name="page" id="home" checked hidden>
+  <input type="radio" name="page" id="quiz" hidden>
+  <input type="radio" name="page" id="result" hidden>
+  <div class="app">
+    <div class="container">
+      <header>
+        <div class="subject"><span class="icon accessibility"><img src="assets/images/icon-accessibility.svg" alt=""></span>Accessibility</div>
+        <div class="theme-switch">
+          <img class="sun" src="assets/images/icon-sun-light.svg" alt="Light mode">
+          <label for="theme" class="switch" aria-label="Change theme"><span></span></label>
+          <img class="moon" src="assets/images/icon-moon-light.svg" alt="Dark mode">
+        </div>
+      </header>
+      <main class="home-page">
+        <div class="intro"><h1>Welcome to the <strong>Frontend Quiz!</strong></h1><p>Pick a subject to get started.</p></div>
+        <div class="categories">
+          <label for="quiz" class="category"><span class="icon html"><img src="assets/images/icon-html.svg" alt=""></span>HTML</label>
+          <label for="quiz" class="category"><span class="icon css"><img src="assets/images/icon-css.svg" alt=""></span>CSS</label>
+          <label for="quiz" class="category"><span class="icon js"><img src="assets/images/icon-js.svg" alt=""></span>JavaScript</label>
+          <label for="quiz" class="category"><span class="icon accessibility"><img src="assets/images/icon-accessibility.svg" alt=""></span>Accessibility</label>
+        </div>
+      </main>
+      <main class="quiz-page">
+        <div class="question">
+          <p class="question-number">Question 6 of 10</p>
+          <h2>Which of these color contrast ratios defines the minimum WCAG 2.1 Level AA requirement for normal text?</h2>
+          <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+        <div class="answers">
+          <input type="radio" name="answer" id="a" hidden><label for="a" class="answer"><span class="letter">A</span>4.5 : 1</label>
+          <input type="radio" name="answer" id="b" hidden><label for="b" class="answer"><span class="letter">B</span>3 : 1</label>
+          <input type="radio" name="answer" id="c" hidden><label for="c" class="answer"><span class="letter">C</span>2.5 : 1</label>
+          <input type="radio" name="answer" id="d" hidden><label for="d" class="answer"><span class="letter">D</span>5 : 1</label>
+          <label for="result" class="btn">Submit answer</label>
+        </div>
+      </main>
+      <main class="result-page">
+        <div class="intro"><h1>Quiz completed <strong>You scored...</strong></h1></div>
+        <div class="result-content">
+          <div class="score-card">
+            <div class="score-subject"><span class="icon accessibility"><img src="assets/images/icon-accessibility.svg" alt=""></span>Accessibility</div>
+            <h2 class="score">8</h2><p>out of 10</p>
+          </div>
+          <label for="home" class="btn">Play Again</label>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
